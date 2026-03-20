@@ -1,0 +1,8 @@
+//
+// Created by coryr on 3/19/2026.
+//
+
+#ifndef ACTIVE_BALANCING_TEST_LTC3300_2_H
+#define ACTIVE_BALANCING_TEST_LTC3300_2_H
+
+#endif //ACTIVE_BALANCING_TEST_LTC3300_2_H
